@@ -1,0 +1,3 @@
+export const WALLET_CONSTANTS = {
+  PAYMENT_TDS_PERCENTAGE: 10,
+};
