@@ -1,0 +1,30 @@
+name: Deploy to RNL Sandbox Ubuntu
+
+on:
+  push:
+    branches:
+      - sandbox # Deploy on pushes to sandbox branch
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v3
+
+      - name: Setup SSH Agent with Key
+        uses: webfactory/ssh-agent@v0.7.0
+        with:
+          ssh-private-key: ${{ secrets.EC2_SSH_KEY }}
+
+      - name: Add EC2 host to known_hosts
+        run: ssh-keyscan -H ${{ secrets.EC2_SANDBOX_HOST }} >> ~/.ssh/known_hosts
+
+      # - name: Sync Project Files to EC2
+      #   run: |
+      #     rsync -avz --delete ./ ${{ secrets.EC2_SANDBOX_USER }}@${{ secrets.EC2_SANDBOX_HOST }}:/home/${{ secrets.EC2_SANDBOX_USER }}/Referral-Loyalty_Backend/
+
+      - name: Run Deployment Script on EC2
+        run: |
+          ssh ${{ secrets.EC2_SANDBOX_USER }}@${{ secrets.EC2_SANDBOX_HOST }} "bash -lc /home/ubuntu/deploy_backend.sh"

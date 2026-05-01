@@ -1,0 +1,82 @@
+[33mc6e681a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeature/rm-reasssign[m[33m, [m[1;31morigin/feature/rm-reasssign[m[33m)[m HEAD@{0}: checkout: moving from feature/rm_reassign to feature/rm-reasssign
+[33m5017d82[m[33m ([m[1;32mfeature/rm_reassign[m[33m)[m HEAD@{1}: checkout: moving from feature/refined_logs to feature/rm_reassign
+[33m56e5494[m[33m ([m[1;31morigin/feature/refined_logs[m[33m, [m[1;32mfeature/refined_logs[m[33m)[m HEAD@{2}: commit: extra import has been removed
+[33maf5a1f5[m HEAD@{3}: commit (merge): took sandbox pull and resolved conflicts
+[33m33733b4[m HEAD@{4}: checkout: moving from feature/pre-redeem-pan-check to feature/refined_logs
+[33m3ff437d[m[33m ([m[1;32mfeature/pre-redeem-pan-check[m[33m)[m HEAD@{5}: commit: mis typed letter s changed
+[33mc7e7ebf[m HEAD@{6}: checkout: moving from feature/rm-reasssign to feature/pre-redeem-pan-check
+[33mc6e681a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeature/rm-reasssign[m[33m, [m[1;31morigin/feature/rm-reasssign[m[33m)[m HEAD@{7}: commit: bank verification rm-reassign query commented
+[33m7f27f1b[m HEAD@{8}: pull origin sandbox: Merge made by the 'ort' strategy.
+[33me665c92[m HEAD@{9}: checkout: moving from feature/pre-redeem-pan-check to feature/rm-reasssign
+[33mc7e7ebf[m HEAD@{10}: commit: code enhanced
+[33mc4d90cf[m HEAD@{11}: commit: additional check for required fields as per payment method added
+[33m43642b2[m[33m ([m[1;32msandbox[m[33m)[m HEAD@{12}: checkout: moving from customerBookingUnits/FvBookingId to feature/pre-redeem-pan-check
+[33m3e3183c[m[33m ([m[1;32mcustomerBookingUnits/FvBookingId[m[33m)[m HEAD@{13}: commit: fv booking id added in getCutomerDetailsByProjectWingUnit
+[33m43642b2[m[33m ([m[1;32msandbox[m[33m)[m HEAD@{14}: checkout: moving from sandbox to customerBookingUnits/FvBookingId
+[33m43642b2[m[33m ([m[1;32msandbox[m[33m)[m HEAD@{15}: pull: Fast-forward
+[33mc1a2d95[m[33m ([m[1;32mfeature/fos_payout[m[33m)[m HEAD@{16}: checkout: moving from feature/pre-redeem-pan-check to sandbox
+[33m43642b2[m[33m ([m[1;32msandbox[m[33m)[m HEAD@{17}: pull origin sandbox: Fast-forward
+[33m32618ba[m HEAD@{18}: commit: logger added for sandbox testing
+[33m8cfef6f[m HEAD@{19}: commit: made tds 0 for invalid pan
+[33m1c2b5e8[m HEAD@{20}: commit: made tds 0 for invalid pan
+[33ma81a111[m HEAD@{21}: commit (merge): pre redeem pan check logger added
+[33m7981c7f[m HEAD@{22}: commit (merge): pre redeem pan check logger added
+[33mb64eaec[m HEAD@{23}: commit: invalid pan frontend modal check verified , code is switch to correct flow
+[33m2138968[m HEAD@{24}: commit: final commit
+[33m04454ca[m HEAD@{25}: commit: additional controller made for understading are commented , original controllers are added for processRedeemtionPanVerification
+[33me16e67b[m HEAD@{26}: checkout: moving from feature/rm-reasssign to feature/pre-redeem-pan-check
+[33me665c92[m HEAD@{27}: commit: get all rm and update customer and bank verification controller created
+[33m7bb0497[m HEAD@{28}: pull origin sandbox: Fast-forward
+[33mc1a2d95[m[33m ([m[1;32mfeature/fos_payout[m[33m)[m HEAD@{29}: checkout: moving from sandbox to feature/rm-reasssign
+[33mc1a2d95[m[33m ([m[1;32mfeature/fos_payout[m[33m)[m HEAD@{30}: checkout: moving from feature/pre-redeem-pan-check to sandbox
+[33me16e67b[m HEAD@{31}: pull origin sandbox: Merge made by the 'ort' strategy.
+[33m4ac5a2a[m HEAD@{32}: commit: commented test if else block in preRedeemption flow
+[33me406677[m HEAD@{33}: commit: testing code added to verify adhar not linked flow
+[33mca0d50a[m HEAD@{34}: commit: pre redeem pan verification pre test code
+[33m9a4916b[m HEAD@{35}: checkout: moving from sandbox to feature/pre-redeem-pan-check
+[33mc1a2d95[m[33m ([m[1;32mfeature/fos_payout[m[33m)[m HEAD@{36}: checkout: moving from feature/pre-redeem-pan-check to sandbox
+[33m9a4916b[m HEAD@{37}: commit (merge): switching to sandbox
+[33mf52bb15[m HEAD@{38}: commit: imps executed succesfully testing upi currently
+[33m38814a8[m HEAD@{39}: checkout: moving from feature/fos_payout to feature/pre-redeem-pan-check
+[33mc1a2d95[m[33m ([m[1;32mfeature/fos_payout[m[33m)[m HEAD@{40}: checkout: moving from sandbox to feature/fos_payout
+[33mc1a2d95[m[33m ([m[1;32mfeature/fos_payout[m[33m)[m HEAD@{41}: pull: Fast-forward
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{42}: checkout: moving from feature/pre-redeem-pan-check to sandbox
+[33m38814a8[m HEAD@{43}: commit (merge): pre redeem pan verification flow
+[33m89ae1ae[m HEAD@{44}: commit (merge): added new controller for pan verfication and aadhaar linkage redeem
+[33mc2d5183[m HEAD@{45}: commit: added new controller for pan verfication and aadhaar linkage redeem
+[33m720097d[m HEAD@{46}: pull: Fast-forward
+[33mf816ee8[m HEAD@{47}: commit: pre redeem pan check api
+[33m854b50f[m HEAD@{48}: commit: is adhar linked check executed
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{49}: checkout: moving from sandbox to feature/pre-redeem-pan-check
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{50}: checkout: moving from feature/rm_reassign to sandbox
+[33m5017d82[m[33m ([m[1;32mfeature/rm_reassign[m[33m)[m HEAD@{51}: pull origin sandbox: Fast-forward
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{52}: checkout: moving from sandbox to feature/rm_reassign
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{53}: checkout: moving from feature/signupAdmin to sandbox
+[33m5a71623[m[33m ([m[1;31morigin/feature/signupAdmin[m[33m, [m[1;32mfeature/signupAdmin[m[33m)[m HEAD@{54}: pull origin sandbox: Merge made by the 'ort' strategy.
+[33mb52e80c[m HEAD@{55}: commit: pagination changes added, count operation in same api , count api commented
+[33mb9d8509[m HEAD@{56}: commit: pagination changes added, count operation in same api , count api commented
+[33m0ac132b[m HEAD@{57}: commit: get all lead by admin is manual added ,get customer detail select 1 from signup customer added
+[33maf8caf6[m HEAD@{58}: commit: tabs for approved reject and pending in signup customers
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{59}: checkout: moving from sandbox to feature/signupAdmin
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{60}: checkout: moving from feature/db-logging-refactor to sandbox
+[33ma3b8887[m[33m ([m[1;31morigin/feature/db-logging-refactor[m[33m, [m[1;32mfeature/db-logging-refactor[m[33m)[m HEAD@{61}: commit: in db logging function req param is added
+[33m53be312[m HEAD@{62}: commit: db logger function implementation
+[33m4448c3f[m HEAD@{63}: commit: logger function tested
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{64}: checkout: moving from sandbox to feature/db-logging-refactor
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{65}: checkout: moving from feature/refined_logs to sandbox
+[33m33733b4[m HEAD@{66}: checkout: moving from feature/admin-profiling_form to feature/refined_logs
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{67}: checkout: moving from sandbox to feature/admin-profiling_form
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{68}: checkout: moving from feature/swagger to sandbox
+[33mf81dcdc[m[33m ([m[1;31morigin/feature/swagger[m[33m, [m[1;32mfeature/swagger[m[33m)[m HEAD@{69}: commit: swagger implementation
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{70}: checkout: moving from sandbox to feature/swagger
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{71}: checkout: moving from feature/refined_logs to sandbox
+[33m33733b4[m HEAD@{72}: checkout: moving from feature/load_testing to feature/refined_logs
+[33ma72a785[m[33m ([m[1;32mfeature/load_testing[m[33m)[m HEAD@{73}: commit: switching to refined logs
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{74}: checkout: moving from sandbox to feature/load_testing
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{75}: checkout: moving from feature/refined_logs to sandbox
+[33m33733b4[m HEAD@{76}: commit: zip functionality added with orignal file creation
+[33m322691d[m HEAD@{77}: commit: Date hirarchy wise file structure for logs
+[33m2f31075[m HEAD@{78}: commit: Cover all the features + end points in admin and customer logs
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{79}: checkout: moving from sandbox to feature/refined_logs
+[33me0a719d[m[33m ([m[1;32mfeature/admin-profiling_form[m[33m)[m HEAD@{80}: checkout: moving from main to sandbox
+[33mf1a3a00[m[33m ([m[1;32mmain[m[33m)[m HEAD@{81}: clone: from https://github.com/SunOrbit-Consulting/Referral-Loyalty_Backend.git
