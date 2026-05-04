@@ -27,6 +27,7 @@ import './cron/demandInvoices.js';
 import cronRoutes from './routes/AdminRoutes/cronRoutes.js';
 import './cron/demandInvoices.js';
 import AssetRoutes from './routes/s3Routes/assetRoutes.js';
+import crmRoutes from './routes/crmRoutes/crmRoutes.js';
 // import {
 //   calculateAsyncTotalRedeemablePointsForAllUsers,
 //   calculateTotalRedeemablePointsForAllUsers,
@@ -81,6 +82,9 @@ app.use('/api/employee', employeeRoutes);
 
 // api cron route
 app.use('/api/cron', cronRoutes);
+
+// CRM hierarchy + leads
+app.use('/api/crm', crmRoutes);
 
 // Is manual 2
 // const filePath = "C:/Users/VJ/Downloads/Import M2 (1).xlsx"
