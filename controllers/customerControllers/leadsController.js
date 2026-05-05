@@ -814,7 +814,7 @@ const handleWhatsAppMessaging = async ({
 
   const link = `https://${process.env.DOMAIN_NAME}/kycform/${encryptedLeadId}`;
   // const link = `http://localhost:5173/kycform/${encryptedLeadId}`;
-  // console.log(' hitting Link:-------------->', link);
+  console.log(' hitting Link:-------------->', link);
 
   // console.log('🔍 Customer Details for WhatsApp (from frontend):', {
   //   customerName,
@@ -1175,7 +1175,7 @@ export const resendKycMessage = async (req, res) => {
     const encryptedLeadId = encryptData(lead.id.toString());
     // const link = `https://${process.env.DOMAIN_NAME}/kycform/${encryptedLeadId}`;
     const link = `https://vjoneparivaar.com/kycform/${encryptedLeadId}`;
-    // console.log('link', link);
+    console.log('link', link);
     const body = {
       leadName: lead.name,
       LeadMobile: lead.mobile,
@@ -1685,3 +1685,5 @@ export const leadAddUnitBonusPointCredit = async (body, transaction = null) => {
 };
 
 // leadAddUnitBonusPointCredit({customerId:23779, leadId:128})
+
+export { getNextUser, handleWhatsAppMessaging, addLeadToSalesApp };

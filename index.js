@@ -27,6 +27,7 @@ import './cron/demandInvoices.js';
 import cronRoutes from './routes/AdminRoutes/cronRoutes.js';
 import './cron/demandInvoices.js';
 import AssetRoutes from './routes/s3Routes/assetRoutes.js';
+import crmRoutes from './routes/AdminRoutes/crmRoutes.js';
 // import {
 //   calculateAsyncTotalRedeemablePointsForAllUsers,
 //   calculateTotalRedeemablePointsForAllUsers,
@@ -78,6 +79,7 @@ app.use('/api/salesapp', salesAppMiddleware, salesAppRoutes);
 // FOS Wallet routes
 app.use('/api/fosWallet', fosWalletRoutes);
 app.use('/api/employee', employeeRoutes);
+app.use('/api/crm', crmRoutes);
 
 // api cron route
 app.use('/api/cron', cronRoutes);
